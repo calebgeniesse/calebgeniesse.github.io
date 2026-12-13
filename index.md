@@ -11,7 +11,7 @@ Founding AI scientist at [Diadia Health](https://diadiahealth.com), building int
 Before this, I was a postdoc in the [Machine Learning & Analytics Group](http://dav.lbl.gov/) at [Lawrence Berkeley National Laboratory](https://www.lbl.gov/), doing scientific ML (e.g., physics-informed neural networks) and interpretability (e.g., developing new ways to visualize loss landscapes and characterize learning).
 
 I did my PhD in [Biophysics](http://med.stanford.edu/biophysics.html) at [Stanford](https://www.stanford.edu/), 
-where I developed new computational methods (using ML and topological data analysis) to study the brain's dynamical organization during ongoing cognition.
+where I developed new ML methods using topological data analysis to study the brain's dynamical organization during ongoing cognition.
 
 <div class="more">
 	<a href="about-me/">more about me</a>
