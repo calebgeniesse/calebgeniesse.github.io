@@ -45,7 +45,12 @@ I did my PhD in [Biophysics](http://med.stanford.edu/biophysics.html) at [Stanfo
 -->
 - **C. Geniesse**, O. Sporns, G. Petri, M. Saggar. **[Generating Dynamical Neuroimaging Spatiotemporal Representations (DyNeuSR) Using Topological Data Analysis](https://doi.org/10.1162/netn_a_00093).** *Network Neuroscience*, 2019. [[code](https://braindynamicslab.github.io/dyneusr)] [[demos](https://braindynamicslab.github.io/dyneusr/demo/)]
 
+- J. Koehler Leman, \[et al, including **C. Geniesse**\]. **[Macromolecular Modeling and Design in Rosetta: Recent Methods and Frameworks](https://doi.org/10.1038/s41592-020-0848-2).** *Nature Methods*, 2020.
+
+- A. Watkins, **C. Geniesse**, W. Kladwang, P. Zakrevsky, L. Jaeger, R. Das. **[Blind Prediction of Noncanonical RNA Structure at Atomic Accuracy](https://doi.org/10.1126/sciadv.aar5316).** *Science Advances*, 2018.
+
 - Z. Wu, B. Ramsundar, E. Feinberg, J. Gomes, **C. Geniesse**, A. Pappu, K. Leswing, V. Pande. **[MoleculeNet: A Benchmark for Molecular Machine Learning](https://doi.org/10.1039/C7SC02664A).** *Chemical Science*, 2018.
+
 
 <div class="more">
 	<a href="publications/">more publications</a>
